@@ -1,0 +1,144 @@
+{
+  "collection": {
+    "title": "Plats traditionnels du monde",
+    "description": "Une sélection de plats emblématiques par région",
+    "source": "Catalogue pédagogique",
+    "updatedAt": "2025-12-14"
+  },
+  "regions": [
+    {
+      "id": "europe",
+      "label": "Europe"
+    },
+    {
+      "id": "asie",
+      "label": "Asie"
+    },
+    {
+      "id": "afrique",
+      "label": "Afrique"
+    },
+    {
+      "id": "amerique",
+      "label": "Amérique"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "dish-001",
+      "name": "Paella",
+      "regionId": "europe",
+      "country": "Espagne",
+      "origin": {
+        "city": "Valence",
+        "context": "Plat paysan cuisiné en extérieur"
+      },
+      "ingredients": [
+        "riz",
+        "safran",
+        "poulet",
+        "fruits de mer"
+      ],
+      "diet": {
+        "vegetarian": false,
+        "glutenFree": false
+      },
+      "difficulty": 3,
+      "serving": {
+        "people": 4,
+        "timeMin": 60
+      },
+      "media": {
+        "image": "https://example.com/paella.jpg",
+        "credit": "Photo libre"
+      }
+    },
+    {
+      "id": "dish-002",
+      "name": "Ramen",
+      "regionId": "asie",
+      "country": "Japon",
+      "origin": {
+        "city": "Fukuoka",
+        "context": "Cuisine populaire urbaine"
+      },
+      "ingredients": [
+        "nouilles",
+        "bouillon",
+        "porc",
+        "œuf"
+      ],
+      "diet": {
+        "vegetarian": false,
+        "glutenFree": false
+      },
+      "difficulty": 2,
+      "serving": {
+        "people": 1,
+        "timeMin": 30
+      },
+      "media": {
+        "image": "https://example.com/ramen.jpg",
+        "credit": "Photo libre"
+      }
+    },
+    {
+      "id": "dish-003",
+      "name": "Couscous",
+      "regionId": "afrique",
+      "country": "Maroc",
+      "origin": {
+        "city": "Fès",
+        "context": "Repas familial traditionnel"
+      },
+      "ingredients": [
+        "semoule",
+        "légumes",
+        "pois chiches",
+        "épices"
+      ],
+      "diet": {
+        "vegetarian": true,
+        "glutenFree": false
+      },
+      "difficulty": 2,
+      "serving": {
+        "people": 6,
+        "timeMin": 90
+      },
+      "media": {
+        "image": "https://example.com/couscous.jpg",
+        "credit": "Photo libre"
+      }
+    },
+    {
+      "id": "dish-004",
+      "name": "Tacos",
+      "regionId": "amerique",
+      "country": "Mexique",
+      "origin": {
+        "city": "Mexico",
+        "context": "Street food populaire"
+      },
+      "ingredients": [
+        "tortilla",
+        "bœuf",
+        "oignon",
+        "coriandre"
+      ],
+      "diet": {
+        "vegetarian": false,
+        "glutenFree": true
+      },
+      "difficulty": 1,
+      "serving": {
+        "people": 2,
+        "timeMin": 20
+      },
+      "media": {
+        "image": "https://example.com/tacos.jpg",
+        "credit": "Photo libre"
+      }
+    }
+  ]
+}
