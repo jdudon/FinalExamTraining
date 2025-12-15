@@ -1,0 +1,222 @@
+/* =========================
+   Base
+========================= */
+:root{
+  --bg: #0f1220;
+  --surface: #151a2e;
+  --surface-2: #1b2140;
+  --text: #e9ecff;
+  --muted: rgba(233, 236, 255, 0.72);
+  --line: rgba(233, 236, 255, 0.12);
+  --shadow: 0 10px 30px rgba(0,0,0,0.30);
+  --radius: 14px;
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(140, 110, 255, 0.22), transparent 60%),
+              radial-gradient(900px 500px at 80% 10%, rgba(0, 210, 255, 0.18), transparent 55%),
+              var(--bg);
+  color: var(--text);
+
+  /* Sticky footer OK */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   Header / Nav
+========================= */
+.site-header{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 18, 32, 0.85);
+  backdrop-filter: blur(10px);
+}
+
+.nav{
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.logo{
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+}
+
+.menu{
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a{
+  display: inline-block;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+
+.menu a:hover{
+  border-color: var(--line);
+  background: rgba(233, 236, 255, 0.06);
+}
+
+/* =========================
+   Hero
+========================= */
+.hero{
+  min-height: 280px;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=70');
+}
+
+/* overlay lisible */
+.hero::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 18, 32, 0.88),
+    rgba(15, 18, 32, 0.35),
+    rgba(15, 18, 32, 0.15)
+  );
+}
+
+.hero-content{
+  position: relative;
+  max-width: var(--max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 22px 18px 26px;
+}
+
+.hero h2{
+  margin: 0 0 6px;
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.15;
+}
+
+.hero p{
+  margin: 0;
+  max-width: 52ch;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =========================
+   Main layout (Flex cards)
+========================= */
+#dishes{
+  flex: 1;
+  max-width: var(--max);
+  margin: 26px auto 34px;
+  padding: 0 18px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  /* éviter étirements */
+  align-items: flex-start;
+  align-content: flex-start;
+}
+
+/* Carte */
+.dish{
+  flex: 1 1 260px;
+  max-width: 360px;
+
+  background: rgba(21, 26, 46, 0.86);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+
+/* Typo carte */
+.dish h2{
+  margin: 0 0 8px;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+}
+
+.dish p{
+  margin: 6px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.dish h3{
+  margin: 12px 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(233, 236, 255, 0.82);
+}
+
+.dish ul{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.dish li{
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+/* Petit séparateur discret */
+.dish h3{
+  padding-top: 10px;
+  border-top: 1px solid rgba(233, 236, 255, 0.10);
+}
+
+/* =========================
+   Footer
+========================= */
+.site-footer{
+  border-top: 1px solid var(--line);
+  background: rgba(15, 18, 32, 0.85);
+  color: var(--muted);
+  text-align: center;
+  padding: 20px 18px;
+  font-size: 12px;
+}
+
+/* =========================
+   Responsive tweaks
+========================= */
+@media (max-width: 520px){
+  .menu{
+    gap: 6px;
+  }
+  .menu a{
+    padding: 7px 8px;
+  }
+  .dish{
+    max-width: none;
+  }
+}
